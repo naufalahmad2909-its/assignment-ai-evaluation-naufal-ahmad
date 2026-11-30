@@ -1,0 +1,17 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.17.0.1:43738 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43754 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43768 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43774 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43788 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43802 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43804 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43818 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43820 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43830 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43846 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36862 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36874 - "POST /ask HTTP/1.1" 200 OK

@@ -1,0 +1,14 @@
+{
+  "recorded_from": "Actual unittest executions in this session",
+  "new_regression_suite": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 14,
+    "run_output_excerpt": "Ran 14 tests in 0.212s\nOK"
+  },
+  "inherited_assignment4_suite": {
+    "command": "python -m unittest discover -s tests -v (working directory system/)",
+    "passed": 13,
+    "run_output_excerpt": "Ran 13 tests in 0.236s\nOK"
+  },
+  "mode": "offline replay and mocked provider for cache boundary tests; not live calls"
+}

@@ -1,0 +1,14 @@
+{
+  "system_origin": "Assignment 4 milik Naufal Ahmad-C24; reference system Assignment 5 tidak dicampur",
+  "source_project": "D:\\REWORK\\Individual Assignment 4\\it-helpdesk-assignment",
+  "normalization_note": "Kolom keenam tanpa nama pada CSV skenario digabungkan kembali ke expected_behavior_note; 12 ID dan query dipertahankan.",
+  "baseline_files": {
+    "app\\main.py": "f3be1aa0b68cebf9a00cb03da8adabfa19a264bd51e40f48170f60193a80d0c1",
+    "app\\rag.py": "a6e379981bdb582fdb2354f4069e425efc7d5b4de9cafac7a9246b5e5b4e2159",
+    "app\\router.py": "e8c02b17ef1a8fa9200628263ac8321992bcf2ea48581a5da57d03eeb87a31f4",
+    "app\\tools.py": "b0ad8b232ff68af919e8b4c5523b70b3ca494939bdc8fb00b0c7199dcd1889ef",
+    "app\\__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "data\\it_helpdesk_knowledge_base.csv": "47f82c6cea6ba99e035c71bae6b05d4248ab4894fa4dc95809f3e9127563c2a6",
+    "data\\mock_tickets.csv": "f4a2f227916f8cfef859e7c451048aecc4c3b6b338ef07bffcf256773efa0d9e"
+  }
+}

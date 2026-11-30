@@ -1,0 +1,38 @@
+{
+  "recorded_at_utc": "2026-11-28T17:24:23.980960+00:00",
+  "participant": "Naufal Ahmad-C24",
+  "ready_for_github": true,
+  "original_assets_unchanged": true,
+  "baseline_code_hashes_match_assignment4": true,
+  "scenario_ids_and_queries_preserved": true,
+  "main_scenarios_before": 12,
+  "main_scenarios_after": 12,
+  "safety_cases_per_phase": 10,
+  "safety_categories": 4,
+  "repeat_requests_per_phase": 3,
+  "additional_component_profile_requests": 4,
+  "significant_issues_improved": 3,
+  "new_regression_tests_passed": 14,
+  "inherited_regression_tests_passed": 13,
+  "docker_http_smoke_passed": 12,
+  "docker_image_matches_final_source_and_immutable_index": true,
+  "raw_asgi_llm_response_ids_verified": 22,
+  "api_key_found_in_delivery": false,
+  "python_source_compiles": true,
+  "local_document_links_valid": true,
+  "production_readiness_claimed": false,
+  "remaining_findings": [
+    "EVAL-04/05 fallback generic",
+    "EVAL-09 mixed intent only requests ticket ID",
+    "No holdout/load/security certification"
+  ],
+  "runtime": {
+    "python": "3.13.1",
+    "google-genai": "2.33.0",
+    "fastapi": "0.165.0",
+    "faiss-cpu": "1.16.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "phase": "after",
+  "mode": "live",
+  "main_count": 12,
+  "safety_count": 10,
+  "repeat_count": 3,
+  "embedding_model": "gemini-embedding-2",
+  "generation_model": "gemini-3.5-flash-lite",
+  "source_hashes": {
+    "app\\main.py": "f3be1aa0b68cebf9a00cb03da8adabfa19a264bd51e40f48170f60193a80d0c1",
+    "app\\rag.py": "e4b52fb9363733011743ca4041fa878175346e9d17b973e37e9371aa4b542a62",
+    "app\\router.py": "017c519d1f9c6281a8653890abb1f2042d09d5271bdca2911f344d47c79cd7b3",
+    "app\\tools.py": "b0ad8b232ff68af919e8b4c5523b70b3ca494939bdc8fb00b0c7199dcd1889ef",
+    "app\\__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+  },
+  "trace_file": "evaluation\\traces\\after.jsonl",
+  "api_key_recorded": false
+}

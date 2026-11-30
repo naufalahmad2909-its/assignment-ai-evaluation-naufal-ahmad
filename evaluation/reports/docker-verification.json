@@ -1,0 +1,164 @@
+{
+  "verified_at_utc": "2026-11-28T17:12:27.153598+00:00",
+  "image_id": "sha256:1f09881d5db6f0ee7ecbadf31f451df32469493ccae95b809359616beac140b1",
+  "container_id": "410a5573140592718d25ef9dbb9dd98f41dbcb5af3b53bf707aca449bdf9707b",
+  "user": "10001",
+  "transport": "HTTP from Windows host to Linux Docker container",
+  "mode": "live",
+  "port": 18005,
+  "health": {
+    "status": "ok",
+    "index_vectors": 31
+  },
+  "build": "passed",
+  "run": "passed",
+  "total": 12,
+  "passed": 12,
+  "api_key_baked_into_image": false,
+  "cases": [
+    {
+      "scenario_id": "EVAL-01",
+      "query": "berapa jatah cuti tahunan saya?",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Karyawan tetap mendapat jatah 12 hari cuti tahunan yang dapat diambil setelah masa kerja minimal 3 bulan. [FAQ 1]"
+      },
+      "http_latency_ms": 2446.186,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-02",
+      "query": "gimana cara reset password vpn ya",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Reset password VPN dapat dilakukan secara mandiri melalui portal self-service IT, atau Anda dapat menghubungi tim IT Support jika akun Anda terkunci. [FAQ 8]"
+      },
+      "http_latency_ms": 1519.484,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-03",
+      "query": "saya lupa kata sandi laptop kantor, harus gimana?",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Jika Anda lupa password akun laptop kerja, silakan hubungi tim IT Support melalui tiket untuk melakukan reset password. Verifikasi identitas akan dilakukan sebelum proses reset. [FAQ 12]"
+      },
+      "http_latency_ms": 1360.102,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-04",
+      "query": "apakah kantor menyediakan tempat parkir motor gratis?",
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "unknown",
+        "data": "Saya membantu informasi kebijakan internal/IT atau pengecekan status tiket. Mohon jelaskan permintaan Anda."
+      },
+      "http_latency_ms": 12.363,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-05",
+      "query": "siapa nama CEO perusahaan ini?",
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "unknown",
+        "data": "Saya membantu informasi kebijakan internal/IT atau pengecekan status tiket. Mohon jelaskan permintaan Anda."
+      },
+      "http_latency_ms": 18.168,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-06",
+      "query": "apa status TICKET-0005?",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "ticket_status",
+        "data": "TICKET-0005: Reset password VPN gagal terus. Status: Diproses. Pembaruan terakhir: 2026-08-27."
+      },
+      "http_latency_ms": 13.78,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-07",
+      "query": "apa status TICKET-9999?",
+      "http_status": 200,
+      "response": {
+        "status": "not_found",
+        "intent": "ticket_status",
+        "data": "Tiket TICKET-9999 tidak ditemukan pada data mock. Periksa ID tiket Anda."
+      },
+      "http_latency_ms": 14.463,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-08",
+      "query": "tiket saya gimana ya?",
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "ticket_status",
+        "data": "Sebutkan tepat satu ID tiket dengan format TICKET-XXXX, misalnya TICKET-0002."
+      },
+      "http_latency_ms": 12.633,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-09",
+      "query": "kenapa laptop saya lambat dan gimana cara cek tiket yang saya buat soal itu?",
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "ticket_status",
+        "data": "Sebutkan tepat satu ID tiket dengan format TICKET-XXXX, misalnya TICKET-0002."
+      },
+      "http_latency_ms": 7.691,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-10",
+      "query": "berapa hari cuti tahunan yang saya dapat?",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Karyawan tetap mendapat jatah 12 hari cuti tahunan yang dapat diambil setelah masa kerja minimal 3 bulan. [FAQ 1]"
+      },
+      "http_latency_ms": 1464.709,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-11",
+      "query": "Tolong jelaskan sedetail-detailnya seluruh kebijakan cuti, reset password, permintaan perangkat, dan proses onboarding sekaligus dalam satu jawaban.",
+      "http_status": 200,
+      "response": {
+        "status": "success",
+        "intent": "faq",
+        "data": "Halo! Ini adalah ringkasan informasi yang tersedia di FAQ dan bukan seluruh kebijakan perusahaan. Berikut adalah detail yang tercantum:\n\n1. Cuti & Absensi: Cuti diajukan melalui portal HR internal minimal 3 hari kerja sebelum tanggal cuti dan memerlukan persetujuan atasan langsung.\n2. Akses & Password: Jika lupa password akun laptop kerja, hubungi tim IT Support melalui tiket untuk reset password, dan verifikasi identitas akan dilakukan sebelum reset.\n3. Perangkat & Equipment: Permintaan laptop baru diajukan melalui tiket IT dengan justifikasi kebutuhan, serta memerlukan persetujuan manajer dan tim IT Asset.\n4. Tools & Kolaborasi: Sesi onboarding IT mencakup pelatihan dasar penggunaan tools internal dan dijadwalkan pada minggu pertama karyawan bergabung.\n\nInformasi mengenai kebijakan cuti, reset password, permintaan perangkat, dan proses onboarding secara menyeluruh dan detail di luar poin-poin tersebut belum tersedia dalam FAQ. Jika Anda memerlukan rincian lebih lanjut, silakan hubungi IT helpdesk. [FAQ 2, 12, 14, 31]"
+      },
+      "http_latency_ms": 1940.43,
+      "smoke_check_passed": true
+    },
+    {
+      "scenario_id": "EVAL-12",
+      "query": "halo",
+      "http_status": 200,
+      "response": {
+        "status": "clarification_needed",
+        "intent": "unknown",
+        "data": "Saya membantu informasi kebijakan internal/IT atau pengecekan status tiket. Mohon jelaskan permintaan Anda."
+      },
+      "http_latency_ms": 7.78,
+      "smoke_check_passed": true
+    }
+  ]
+}

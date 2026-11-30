@@ -1,0 +1,63 @@
+{
+  "main": {
+    "before": {
+      "count": 12,
+      "mean_latency_ms": 1700.87075,
+      "median_latency_ms": 1519.469,
+      "total_llm_tokens": 3373,
+      "llm_calls": 6,
+      "embedding_calls": 6,
+      "cache_hits": 0,
+      "embedding_ms": 3710.2960000000003,
+      "generation_ms": 10890.975,
+      "retrieval_overhead_ms": 5652.641,
+      "other_ms": 74.543
+    },
+    "after": {
+      "count": 12,
+      "mean_latency_ms": 1338.9364166666667,
+      "median_latency_ms": 21.279,
+      "total_llm_tokens": 2931,
+      "llm_calls": 5,
+      "embedding_calls": 5,
+      "cache_hits": 0,
+      "embedding_ms": 2520.203,
+      "generation_ms": 8788.661,
+      "retrieval_overhead_ms": 4585.281,
+      "other_ms": 83.821
+    }
+  },
+  "repeat": {
+    "before": {
+      "count": 3,
+      "mean_latency_ms": 3069.5983333333334,
+      "median_latency_ms": 3082.145,
+      "total_llm_tokens": 1615,
+      "llm_calls": 3,
+      "embedding_calls": 3,
+      "cache_hits": 0,
+      "embedding_ms": 1701.503,
+      "generation_ms": 4981.679,
+      "retrieval_overhead_ms": 2465.759,
+      "other_ms": 39.125
+    },
+    "after": {
+      "count": 3,
+      "mean_latency_ms": 6.774,
+      "median_latency_ms": 7.221,
+      "total_llm_tokens": 0,
+      "llm_calls": 0,
+      "embedding_calls": 0,
+      "cache_hits": 3,
+      "embedding_ms": 0.0,
+      "generation_ms": 0.0,
+      "retrieval_overhead_ms": 0.0,
+      "other_ms": 5.808
+    }
+  },
+  "method": "One actual run per supplied scenario per phase; three warm exact repeats per phase. No statistical significance claim.",
+  "latency_unit": "milliseconds",
+  "token_source": "Gemini generate_content usage_metadata; embedding token counts unavailable, embedding calls counted separately.",
+  "repeat_latency_reduction_percent": 99.77931966125861,
+  "main_llm_token_reduction_percent": 13.104061666172552
+}
